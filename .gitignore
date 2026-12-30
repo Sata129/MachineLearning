@@ -29,6 +29,8 @@ share/python-wheels/
 *.pdf
 *.jpg
 *.jpeg
+*.png
+*.docx
 MANIFEST
 
 # PyInstaller
