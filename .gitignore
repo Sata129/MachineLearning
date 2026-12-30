@@ -25,6 +25,10 @@ share/python-wheels/
 .installed.cfg
 *.egg
 *.zip
+*.ipynb_checkpoints
+*.pdf
+*.jpg
+*.jpeg
 MANIFEST
 
 # PyInstaller
